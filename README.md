@@ -4,7 +4,7 @@
 
 
 ### 🔗 Conéctate conmigo
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/fabi%C3%A1n-andr%C3%A9s-garz%C3%B3n-vesga-86bb3414a/](https://www.linkedin.com/in/raymundo-torres-diaz-140734204/)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([[https://www.linkedin.com/in/fabi%C3%A1n-andr%C3%A9s-garz%C3%B3n-vesga-86bb3414a/](https://www.linkedin.com/in/raymundo-torres-diaz-140734204/)])  
 📧 **raymundo.torres.diaz@gmail.com**
 
 ---
