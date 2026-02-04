@@ -2,5 +2,5 @@
 
 💻Ingeniero en Sistemas Computacionales
 
-![GitHub commit activity](https://img.shields.io/github/commit-activity/w/raewashere/calibraciones)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/w/raewashere/tareas)
 
